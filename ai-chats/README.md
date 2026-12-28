@@ -10,41 +10,43 @@ This folder preserves the **authentic AI conversations** used while building **F
 
 | File | Tracked in Git? | Purpose |
 | :--- | :---: | :--- |
-| **`antigravity-filesure-conversation.md`** | Yes | Complete chronological Markdown export of the original Antigravity build session (**publication copy** with personal paths redacted). |
-| **`antigravity-original-transcript.jsonl`** | **No** (`.gitignore`) | Byte-for-byte **private local backup** of the original unmodified `transcript_full.jsonl` source. Excluded from public GitHub commits because it contains local Windows paths. |
-| **`README.md`** | Yes | Explains the export format, disclosures, privacy redaction, and ChatGPT export checklist. |
+| **`antigravity-filesure-conversation.md`** | Yes | Complete chronological Markdown export of the Antigravity build & deployment session (**publication copy** with personal paths, usernames, emails, and conversation IDs redacted). |
+| **`antigravity-original-transcript.jsonl`** | **No** (`.gitignore`) | Byte-for-byte **private local backup** of the initial `224`-record snapshot (`439,285` bytes) of `transcript_full.jsonl`. Preserved unmodified and excluded from public GitHub commits because it contains local Windows paths. |
+| **`README.md`** | Yes | Explains the export format, record counts, omissions, privacy redaction, and ChatGPT export checklist. |
 
 ---
 
 ## Export Format & Disclosures (`antigravity-filesure-conversation.md`)
 
-Converted directly from `transcript_full.jsonl` (snapshot of **224 top-level JSONL records**, `2026-12-28T12:51:57Z` to `2026-12-28T17:55:21Z`):
+Converted directly from live `transcript_full.jsonl` (snapshot of **324 top-level JSONL records**, `629,785` bytes, `2026-12-28T12:51:57Z` to `2026-12-28T18:52:30Z`, steps `0–323`):
 
-- **Preserved verbatim in chronological order (224 top-level records total):**
-  - `14` user messages (`USER_INPUT`)
-  - `73` assistant turns (`PLANNER_RESPONSE`) with full visible responses
-    - Containing **`122` nested tool calls** across `50` of those `73` `PLANNER_RESPONSE` records (*tool calls are nested inside assistant records and are not additional top-level records*)
-  - `121` tool results (`GENERIC`) with full text outputs
-  - `16` system notifications (`SYSTEM_MESSAGE`)
-- **Markdown structure:** `224` top-level `## Step <N> — ...` sections and `122` nested `- **Tool:** ...` entries (`14 + 73 + 121 + 16 = 224`).
+- **Preserved verbatim in chronological order (324 top-level records total):**
+  - `25` user messages (`USER_INPUT`)
+  - `117` assistant turns (`PLANNER_RESPONSE`) with full visible responses
+    - Containing **`161` nested tool calls** across `79` of those `117` `PLANNER_RESPONSE` records (*tool calls are nested inside assistant records and are not additional top-level records*)
+  - `160` tool results (`GENERIC`) with full text outputs
+  - `22` system notifications (`SYSTEM_MESSAGE`)
+- **Markdown structure:** `324` top-level `## Step <N> — ...` sections and `161` nested `- **Tool:** ...` entries (`25 + 117 + 160 + 22 = 324`).
 - **Source truncation:** `0` entries in `transcript_full.jsonl` contained `truncated_fields`.
 - **Transparent omissions in the readable Markdown copy:**
-  - `40` internal `thinking` reasoning blocks are omitted from Markdown readability and preserved intact inside the private `.jsonl` backup.
+  - `59` internal `thinking` reasoning blocks are omitted from Markdown readability.
   - `3` inline binary screenshot `media` attachments are noted in place (not embedded as raw binaries in plain Markdown); the `2` verified final UI screenshots are saved in `docs/screenshots/`.
-- **Snapshot note:** Because the build session was still active when the export was generated, the copy captures all turns up to `2026-12-28T17:55:21Z`.
+- **Backup relationship:** The initial `224`-record local private backup (`439,285` bytes) matches the exact byte-for-byte prefix of the `324`-record live `transcript_full.jsonl`.
+- **Snapshot note:** Because this conversation was still active when this export ran, it captures all turns through step `323` (`2026-12-28T18:52:30Z`).
 
 ---
 
 ## Privacy Redaction (Publication Copy Only)
 
-To keep personal local system information out of a public GitHub repository, **only `antigravity-filesure-conversation.md`** had mechanical find-and-replace redactions applied:
+To keep personal information out of a public GitHub repository, **only `antigravity-filesure-conversation.md`** had mechanical find-and-replace redactions applied:
 
 - Local Windows username → `<username>`
 - Local workspace path → `<project-root>`
 - Local parent folder path → `<local-folder>`
+- GitHub noreply / personal email addresses → `<github-noreply-email>` / `<redacted-email>` *(synthetic `.example.in` fictional company emails remain unchanged)*
 - Local Antigravity conversation ID → `<conversation-id>`
 
-The private backup (`antigravity-original-transcript.jsonl`) was **not altered** and remains identical to the original source file.
+The private backup (`antigravity-original-transcript.jsonl`) was **not altered**.
 
 ---
 
