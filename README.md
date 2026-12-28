@@ -2,6 +2,11 @@
 
 A modern, responsive web application for searching, filtering, inspecting, and exporting a synthetic dataset of **600 fictional Indian companies and LLPs**. Built as a college take-home assignment with React, Vite, TypeScript, Tailwind CSS, and Fuse.js.
 
+## Live Demo
+
+- **Live App (Vercel):** [https://filesure-gamma-three.vercel.app](https://filesure-gamma-three.vercel.app)
+- **GitHub Repository:** [https://github.com/nishiee-max/filesure](https://github.com/nishiee-max/filesure)
+
 > **Synthetic Data Disclaimer:** Every company name, CIN/LLPIN-style identifier, address, capital figure, director/partner name, and email address (`.example.in`) in this repository is **100% fictional and synthetically generated** for educational demonstration. None of the records represent real companies or official Ministry of Corporate Affairs (MCA) filings.
 
 ---
@@ -140,8 +145,8 @@ Verified via `npm run data:validate`:
 **Prerequisites:** Node.js `18+` and `npm`.
 
 ```bash
-# 1. Clone the repository (replace <your-username> with your GitHub handle)
-git clone https://github.com/<your-username>/filesure.git
+# 1. Clone the repository
+git clone https://github.com/nishiee-max/filesure.git
 cd filesure
 
 # 2. Install dependencies
@@ -193,7 +198,7 @@ This project is pre-configured for **Vercel** via [vercel.json](./vercel.json):
 - **Framework Preset:** `Vite`
 - **Build Command:** `npm run build`
 - **Output Directory:** `dist`
-- **Live Demo URL:** *(Pending deployment — add your actual Vercel URL here after deploying)*
+- **Live Demo URL:** [https://filesure-gamma-three.vercel.app](https://filesure-gamma-three.vercel.app)
 
 ---
 
